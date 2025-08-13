@@ -1,0 +1,84 @@
+@import url(./netflix4.css);
+#brother_parnt {
+  height: 1020px;
+  width: 1510px;
+  background-image: linear-gradient(rgb(52, 51,51));
+  font-size: 20px;
+  color: white;
+  margin-top: -140px;
+}
+.pluse1:hover,
+.pluse2:hover,
+.pluse3:hover,
+.pluse4:hover,
+.pluse5:hover,
+.pluse6:hover {
+  background-color: rgb(78, 78, 78);
+  box-shadow: 0px 0px 50px 2px rgb(50, 32, 30);
+}
+.pluse1 {
+  height: 95px;
+  width: 83%;
+  background-color: rgb(39, 39, 39);
+  border: 5px solid rgb(48, 48, 48);
+  margin: 10px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 20px;
+}
+.pluse2 {
+  height: 97px;
+  width: 83%;
+  background-color: rgb(39, 39, 39);
+  border: 5px solid rgb(48, 48, 48);
+  margin: 10px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 20px;
+}
+.pluse3 {
+  height: 97px;
+  width: 83%;
+  background-color: rgb(39, 39, 39);
+  border: 5px solid rgb(48, 48, 48);
+  margin: 10px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 20px;
+}
+.pluse4 {
+  height: 97px;
+  width: 83%;
+  background-color: rgb(39, 39, 39);
+  border: 5px solid rgb(48, 48, 48);
+  margin: 10px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 20px;
+}
+.pluse5 {
+  height: 97px;
+  width: 83%;
+  background-color: rgb(39, 39, 39);
+  border: 5px solid rgb(48, 48, 48);
+  margin: 10px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 20px;
+}
+.pluse6 {
+  height: 97px;
+  width: 83%;
+  background-color: rgb(39, 39, 39);
+  border: 5px solid rgb(48, 48, 48);
+  margin: 10px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 20px;
+}
